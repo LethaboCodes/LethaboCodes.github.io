@@ -1,357 +1,274 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-ZA">
 <head>
-    <link rel="icon" type="image/png" href="favicon.png">
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>Lethabo Simon Letsoalo | Portfolio</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="preload" as="image" href="profile.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Lethabo Letsoalo | Full-Stack Software Engineer in Cape Town</title>
+    <meta name="description" content="Full-stack software engineer at DigiOutsource in Cape Town. My work spans .NET backend services, event-driven integrations and production support.">
+    <meta name="theme-color" content="#000000">
+    <link rel="canonical" href="https://lethabocodes.github.io/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://lethabocodes.github.io/">
+    <meta property="og:title" content="Lethabo Letsoalo | Full-Stack Software Engineer">
+    <meta property="og:description" content="From a graduate challenge to a live integration service. Explore my backend work, engineering practices and projects in Cape Town.">
+    <meta property="og:image" content="https://lethabocodes.github.io/profile.png">
+    <meta property="og:image:alt" content="Portrait of Lethabo Letsoalo">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/png" href="favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Orbitron&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Orbitron&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;family=Space+Grotesk:wght@400..700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=3">
+    <script src="portfolio.js?v=3" defer></script>
 </head>
-<body>
-    <div id="start" style="text-align:center; padding: 1vh; line-height: 1; background-color: #000000; font-size: 0.9rem;color: #fffdfd;">
-        Last Updated: <span id="last-updated-date">February 28, 2026</span>
+<body id="start">
+    <a class="skip" href="#about">Skip to content</a>
+    <div class="topline">
+        <span>Cape Town, South Africa</span>
+        <a href="https://github.com/LethaboCodes">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/lethabo07/">LinkedIn ↗</a>
     </div>
-
     <header>
         <div>
-            <p>&lt;/&gt; Portfolio</p>
-            <h1>Lethabo Letsoalo</h1>
-            <p>{Software Engineer}</p>
+            <p class="portfolio-label"><span aria-hidden="true">&lt;/&gt;</span> Portfolio</p>
+            <h1>Lethabo<br> Letsoalo</h1>
+            <p class="role">{Full-stack software engineer}</p>
+            <p class="focus">Backend systems and integrations at DigiOutsource</p>
         </div>
-        <img src="profile.png" alt="Lethabo Letsaolo" class="profile-image" loading="eager" fetchpriority="high" draggable="false">
+        <img src="portrait.webp" srcset="portrait-small.webp 720w, portrait.webp 1440w"
+             sizes="(max-width: 680px) 96vw, 53vw" width="1440" height="1440"
+             alt="Lethabo Letsoalo" class="profile-image" fetchpriority="high" draggable="false">
     </header>
 
-    <div id="nav-spacer" aria-hidden="true"></div>
-    <nav>
+    <nav aria-label="Main">
         <a href="#start">LETHABO</a>
-        <a href="#about">About me</a>
-        <a href="#education">Education</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
+        <button type="button" aria-expanded="false" aria-controls="sections" hidden>Menu</button>
+        <div id="sections">
+            <a href="#about">About me</a>
+            <a href="#experience">Experience</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+        </div>
     </nav>
 
-    <section id="about">
-        <div class="about-row">
-            <div id="nodiv" class="about-heading">
-                <h2>Who is </h2>
-                <h2 id="who">Lethabo</h2>
-            </div>
-            <p>
-                The name "Lethabo" means "joy" in Sepedi, and it reflects my deep belief in the power of happiness and positivity in every aspect of life. I strive to embody this joy through my work, relationships, and personal growth. My vision is to create meaningful solutions that not only solve problems but also bring about positive change, whether it’s through technology, collaboration, or personal interactions. I aspire to build a career that allows me to inspire, uplift, and share the joy I feel in both my professional and personal endeavors, all while continuing to grow, learn, and contribute to the world around me.
-            </p>
+    <main>
+    <section id="about" class="split">
+        <div>
+            <h2>Who is<br><strong>Lethabo?</strong></h2>
+            <p>My name means “joy” in Sepedi.</p>
         </div>
-        <div class="about-row about-row--reverse">
-            <div class="about-heading">
-                <h2 id="who">Letsoalo</h2>
-            </div>
-            <p>
-                I’m a dedicated Full-Stack Engineer with a strong foundation in Java and Python. My passion lies in creating efficient backend systems and intuitive user interfaces that deliver seamless experiences. With a focus on clean code and problem-solving, I enjoy developing applications that are both robust and scalable. From designing database structures to writing server-side logic and crafting user-friendly frontends, I bring a well-rounded approach to software development. I am continually exploring new technologies and refining my skills to deliver impactful and reliable solutions.
-            </p>
+        <div class="prose">
+            <p>I’m a full-stack software engineer in Cape Town. I joined DigiOutsource as a graduate and now spend most of my time building and supporting backend services.</p>
+            <p>I like following a problem across a distributed system. If a message goes missing, I want to know where its trail ends, from the code that sent it to the database where it should have landed.</p>
+            <p>That curiosity shapes how I use AI, too. I experiment with coding agents, models and reusable instructions, then check their suggestions against what the software actually does.</p>
         </div>
     </section>
 
-    <section id="education">
-        <!-- Backdrop text -->
-        <div class="backdrop-text">EDUCATION</div>
-        
-        <!-- Education content -->
-        <div class="education-items">
-            <p>B.Sc. Computer Science & Business Computing, University of Cape Town</p>
-            <p>2022 - 2024</p>
-        </div>
-    </section>    
-
-    <section id="skills" style="background-color: rgb(0, 0, 0); padding: 0rem; position: relative; overflow: hidden;">
-        <div id="backdrop-text">SKILLS</div>
-        <div class="skills-grid">
-            <div class="skill">
-                <h3>AI Developer Tools</h3>
-                <p>GitHub Copilot, Prompt Engineering</p>
-                <p><strong>Experience:</strong> Moderate</p>
-                <p><strong>Proficiency:</strong> Intermediate</p>
-            </div>
-            <div class="skill">
-                <h3>Version Control & Agile</h3>
-                <p>Git, GitHub, GitLab, Team Collaboration</p>
-                <p><strong>Experience:</strong> Extensive</p>
-                <p><strong>Proficiency:</strong> Advanced</p>
-            </div>
-            <div class="skill">
-                <h3>Frontend Development</h3>
-                <p>Angular Components, JavaScript, HTML & CSS</p>
-                <p><strong>Experience:</strong> Moderate</p>
-                <p><strong>Proficiency:</strong> Intermediate</p>
-            </div>
-            <div class="skill">
-                <h3>C# & .NET Ecosystem</h3>
-                <p>.NET 8, Worker Services, ASP.NET Core</p>
-                <p><strong>Experience:</strong> Limited</p>
-                <p><strong>Proficiency:</strong> Beginner</p>
-            </div>
-            <div class="skill">
-                <h3>Observability</h3>
-                <p>Prometheus, Grafana, Kibana, Elasticsearch</p>
-                <p><strong>Experience:</strong> Limited</p>
-                <p><strong>Proficiency:</strong> Beginner</p>
-            </div>
-            <div class="skill">
-                <h3>Databases</h3>
-                <p>MS SQL Server, MySQL, MongoDB, Data Modeling and Normalization</p>
-                <p><strong>Experience:</strong> Moderate</p>
-                <p><strong>Proficiency:</strong> Intermediate</p>
-            </div>
-            <div class="skill">
-                <h3>Event-Driven Architecture</h3>
-                <p>Kafka, RabbitMQ, Consumer/Producer Patterns</p>
-                <p><strong>Experience:</strong> Limited</p>
-                <p><strong>Proficiency:</strong> Beginner</p>
-            </div>
-            <div class="skill">
-                <h3>System Architecture & Patterns</h3>
-                <p>Outbox, Temporal Patterns, DLQ, Resiliency</p>
-                <p><strong>Experience:</strong> Limited</p>
-                <p><strong>Proficiency:</strong> Beginner</p>
-            </div>
-            <div class="skill">
-                <h3>DevOps & Containerization</h3>
-                <p>Kubernetes, Rancher, Docker, GitLab CI/CD</p>
-                <p><strong>Experience:</strong> Limited</p>
-                <p><strong>Proficiency:</strong> Beginner</p>
-            </div>
-            <div class="skill">
-                <h3>API Design & Integrations</h3>
-                <p>RESTful Services, Data Enrichment pipelines</p>
-                <p><strong>Experience:</strong> Moderate</p>
-                <p><strong>Proficiency:</strong> Intermediate</p>
-            </div>
-            <div class="skill">
-                <h3>Java & Object-Oriented Design</h3>
-                <p>Core Java, Design Patterns (Factory, Singleton, Observer)</p>
-                <p><strong>Experience:</strong> Moderate</p>
-                <p><strong>Proficiency:</strong> Intermediate</p>
-            </div>
-            <div class="skill">
-                <h3>Python</h3>
-                <p>Data Analysis, Web Scraping, Scripting</p>
-                <p><strong>Experience:</strong> Moderate</p>
-                <p><strong>Proficiency:</strong> Intermediate</p>
-            </div>
-        </div>
-    </section>
-    
-    
-
-    <section id="projects">
-        <!-- Large backdrop text -->
-        <div class="backdrop-text">PROJECTS</div>
-        
-        <div class="projects-navigation" aria-label="Project navigation">
+    <section id="experience" aria-labelledby="experience-title">
+        <h2 class="backdrop-text" id="experience-title">Experience</h2>
+        <article class="split employer">
             <div>
+                <h3>DigiOutsource</h3>
+                <p>Cape Town, South Africa</p>
+                <p>March 2025 – Present</p>
+                <a class="story-link" href="#innovation">From winning proposal to production ↓</a>
+            </div>
+            <div class="timeline">
+                <div class="position">
+                    <p class="date">March 2026 – Present</p>
+                    <h4>Software Engineer I (Full-Stack)</h4>
+                    <p>After the 12-month graduate programme, I joined the team permanently. We support over 40 backend services and several shared frontend applications for promotions, customer communications and third-party integrations.</p>
+                    <p>I plan, implement and review changes, then test and deploy them through CI/CD and check the results in production. I also help move Windows Services into containers, from checking dependencies to validating deployments in Kubernetes.</p>
+                    <p>On call, I trace faults across applications, databases and message queues. I work with QA, analysts, database administrators and business intelligence teams to investigate issues and improve alerts and runbooks.</p>
+                </div>
+                <div class="position">
+                    <p class="date">March 2025 – February 2026</p>
+                    <h4>Graduate Software Engineer</h4>
+                    <p>I worked on backend services and shared interfaces, upgraded database drivers and migrated dependencies in shared libraries. I learned to test asynchronous code and trace messages between services.</p>
+                </div>
+            </div>
+        </article>
+        <aside id="innovation" class="achievement split" aria-labelledby="challenge">
+            <h3 id="challenge">Graduate Innovation Challenge <span>– Winner</span></h3>
+            <div class="prose">
+                <p>A fellow graduate in cybersecurity and I investigated a marketing attribution problem. I designed and presented the technical approach, and our proposal was selected as a winning entry.</p>
+                <p>I took the lead on implementation, working across teams to build an event-driven integration service. It’s now live in production, and I’m responsible for its ongoing development and maintenance.</p>
+            </div>
+        </aside>
+        <article class="split employer">
+            <div>
+                <h3>University of Cape Town</h3>
+                <p>Avenue Road Residence</p>
+            </div>
+            <div>
+                <p class="date">January 2023 – November 2023</p>
+                <h4>Computer Science Tutor</h4>
+                <p>I tutored students one-on-one in programming and algorithms, adapting each explanation until they could work through the next problem independently.</p>
+            </div>
+        </article>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-title">
+        <h2 class="backdrop-text" id="skills-title">Skills</h2>
+        <p class="skills-intro">Open a discipline to see how I use these tools. <a href="#ai">See how I work with AI ↓</a></p>
+        <div class="disciplines">
+            <details open>
+                <summary>Backend engineering <span>C#, .NET, ASP.NET Core, REST APIs, Worker Services</span></summary>
+                <p>I build APIs and background workers that process events and integrate with external platforms. I check how each service handles invalid input and failed requests.</p>
+            </details>
+            <details>
+                <summary>Distributed systems and messaging <span>Microservices, Kafka, RabbitMQ, asynchronous messaging</span></summary>
+                <p>I follow events from producer to consumer and investigate failed deliveries. I look at retries and dead-letter queues to work out which messages need recovery and which have already been processed.</p>
+            </details>
+            <details>
+                <summary>Data and persistence <span>SQL Server, MongoDB, MySQL</span></summary>
+                <p>I query relational tables and NoSQL documents to validate data, trace changes across services and investigate discrepancies. I review indexes against the queries an application runs.</p>
+            </details>
+            <details>
+                <summary>Frontend engineering <span>Angular, TypeScript, JavaScript, HTML, CSS</span></summary>
+                <p>I update components in shared Angular applications and connect them to backend APIs, checking how the interface behaves when data is missing or a request fails.</p>
+            </details>
+            <details>
+                <summary>Infrastructure and delivery <span>Git, GitLab CI/CD, Docker, Kubernetes, Rancher</span></summary>
+                <p>When containerising a service, I check its dependencies and configuration, follow the deployment through the pipeline and inspect the running workload in Rancher.</p>
+            </details>
+            <details>
+                <summary>Observability <span>Grafana, Prometheus, Kibana, Elasticsearch</span></summary>
+                <p>I use Prometheus metrics and Grafana dashboards to narrow down when a problem started. I then search application logs in Kibana to understand which requests or messages were affected.</p>
+            </details>
+            <details>
+                <summary>Engineering practices <span>Object-oriented design, automated tests, code review, debugging</span></summary>
+                <p>I break changes into reviewable pieces with my Agile team, test failure paths and document operational decisions. I draw on design principles, algorithms and data structures to keep the implementation understandable.</p>
+            </details>
+            <details>
+                <summary>Study and side projects <span>Java, Python, React, React Native, Expo, Firebase, Supabase</span></summary>
+                <p>At university and in independent projects, I’ve used Java for object-oriented programming and Python for scripts and data analysis. My projects include a React dashboard and mobile apps built with React Native.</p>
+            </details>
+        </div>
+
+        <article class="workflow split" id="ai">
+            <div>
+                <h3>AI-assisted <br>engineering</h3>
+                <p>Cursor, GitHub Copilot and OpenAI Codex</p>
+            </div>
+            <ol>
+                <li><h4>Map the codebase</h4><p>I ask an agent to trace a request through unfamiliar code. I read the files it points to and give it the relevant interfaces, constraints and examples before planning a change.</p></li>
+                <li><h4>Choose how to work</h4><p>I pair interactively on ambiguous bugs and delegate bounded changes to autonomous agents. I choose the model and context size for the task, reusing instructions and agent skills to save time and tokens.</p></li>
+                <li><h4>Check the result</h4><p>I review the diff and any generated tests, look for missed edge cases and reproduce defects. I run the tests and compare logs and runtime behaviour with what I expected.</p></li>
+            </ol>
+        </article>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-title">
+        <div class="projects-navigation">
+            <h2 class="backdrop-text" id="projects-title">Projects</h2>
+            <div role="group" aria-label="Project navigation" hidden>
                 <button type="button" class="projects-arrow" data-direction="-1" aria-label="Scroll to previous projects" aria-controls="project-list"><span aria-hidden="true"></span></button>
                 <button type="button" class="projects-arrow" data-direction="1" aria-label="Scroll to next projects" aria-controls="project-list"><span aria-hidden="true"></span></button>
             </div>
         </div>
-        <!-- Scrollable projects container -->
-        <div class="projects" id="project-list" tabindex="0" aria-label="Projects; scroll horizontally to see more">
-            <div class="project">
-                <span class="project-category">Mobile app · Community</span>
+        <div class="projects" id="project-list" tabindex="0" role="region" aria-label="Selected projects">
+            <article class="project">
+                <span class="project-category">Personal app · In development</span>
                 <h3>Nabbit</h3>
-                <p>A local giveaway app that helps people pass useful items on to nearby communities, with privacy-conscious pickup areas and safer requests.</p>
-                <p><a href="https://nabbit.co.za" target="_blank" rel="noopener noreferrer">Visit Nabbit <span aria-hidden="true">↗</span></a></p>
-                <div class="project-preview"><a class="project-preview-link" href="https://nabbit.co.za" target="_blank" rel="noopener noreferrer" aria-label="Visit Nabbit website"></a><iframe src="https://nabbit.co.za" title="Nabbit landing page preview" loading="lazy" scrolling="no" tabindex="-1"></iframe></div>
-            </div>
-            <div class="project">
-                <span class="project-category">Website · Beauty</span>
+                <p>I’m building a way to give away useful items locally. People can browse nearby listings and request an item without the giver posting an exact pickup address.</p>
+                <p class="stack">React Native, Expo, TypeScript, Supabase</p>
+                <a href="https://nabbit.co.za" target="_blank" rel="noopener noreferrer" aria-label="Visit landing page for Nabbit (new tab)">Visit landing page <span aria-hidden="true">↗</span></a>
+                <div class="project-preview">
+                    <a class="project-preview-link" href="https://nabbit.co.za" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"></a>
+                    <iframe src="https://nabbit.co.za" title="Nabbit preview" loading="lazy" tabindex="-1" inert scrolling="no" referrerpolicy="no-referrer"></iframe>
+                </div>
+            </article>
+            <article class="project">
+                <span class="project-category">Salon website · Live</span>
                 <h3>Hair by Emy</h3>
-                <p>
-                    Designed and developed a salon website for Hair by Emy, showcasing services and making it easy for clients to explore the brand online.
-                </p>
-                <p>
-                    <a href="https://hair-by-emy.vercel.app/index.html" target="_blank" rel="noopener noreferrer">Visit Hair by Emy</a>
-                </p>
-                <div class="project-preview"><a class="project-preview-link" href="https://hair-by-emy.vercel.app/index.html" target="_blank" rel="noopener noreferrer" aria-label="Visit Hair by Emy website"></a><iframe src="https://hair-by-emy.vercel.app/index.html" title="Hair by Emy website preview" loading="lazy" scrolling="no" tabindex="-1"></iframe></div>
-            </div>
-            <div class="project">
-                <span class="project-category">eCommerce · Tourism</span>
-                <h3>HIKE: Tourism eCommerce Solution</h3>
-                <p>
-                    Developed HIKE, an eCommerce prototype, designed to promote South African tourism by enabling users to browse, order, and purchase outdoor adventure products.
-                </p>
-                <p>
-                    <a href="https://ltslet011.wixsite.com/hike-1" target="_blank" rel="noopener noreferrer">Visit the HIKE Website</a>
-                </p>
-                <div class="project-preview"><a class="project-preview-link" href="https://ltslet011.wixsite.com/hike-1" target="_blank" rel="noopener noreferrer" aria-label="Visit HIKE website"></a><iframe src="https://ltslet011.wixsite.com/hike-1" title="HIKE website preview" loading="lazy" scrolling="no" tabindex="-1"></iframe></div>
-            </div>
-            <div class="project">
-                <span class="project-category">Mobile app · Education</span>
-                <h3>TuToR Platform</h3>
-                <p>
-                    A mobile tutoring app for UCT students, featuring secure authentication, tutor matching, real-time chat, and session management.
-                </p>
-                <!-- Link to GitHub Repository -->
-                <p>
-                    <a href="https://github.com/LethaboCodes/TuToR-App" target="_blank" rel="noopener noreferrer">
-                        View the GitHub Repository
-                    </a>
-                </p>
-            
-                <!-- Screenshot Gallery -->
-                <div class="screenshot-gallery">
-                    <img src="TuToR App/Home Screen.png" alt="TuToR Home Screen" width="200" style="margin: 5px;">
-                    <img src="TuToR App/Frame 6.png" alt="TuToR Chat Feature" width="200" style="margin: 5px;">
-                    <img src="TuToR App/Profile Screen.png" alt="TuToR Tutor Profile" width="200" style="margin: 5px;">
-                    <img src="TuToR App/Find Tutor Screen 5.png" alt="TuToR Tutor Profile" width="200" style="margin: 5px;">
-                    <img src="TuToR App/Sign In Screen.png" alt="TuToR Tutor Profile" width="200" style="margin: 5px;">
-                    <img src="TuToR App/Notifications Screen.png" alt="TuToR Tutor Profile" width="200" style="margin: 5px;">
-                    <img src="TuToR App/Welcome Screen.png" alt="TuToR Tutor Profile" width="200" style="margin: 5px;">
-                    <img src="TuToR App/Tutor Home Screen.png" alt="TuToR Tutor Profile" width="200" style="margin: 5px;">
+                <p>I designed and built a gallery for a braiding salon so clients can compare styles, check prices and read the booking policy before making an appointment.</p>
+                <p class="stack">HTML, CSS, JavaScript</p>
+                <a href="https://hair-by-emy.vercel.app/index.html" target="_blank" rel="noopener noreferrer" aria-label="Visit website for Hair by Emy (new tab)">Visit website <span aria-hidden="true">↗</span></a>
+                <div class="project-preview">
+                    <a class="project-preview-link" href="https://hair-by-emy.vercel.app/index.html" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"></a>
+                    <iframe src="https://hair-by-emy.vercel.app/index.html" title="Hair by Emy preview" loading="lazy" tabindex="-1" inert scrolling="no" referrerpolicy="no-referrer"></iframe>
                 </div>
-            </div>
-            <div class="project">
-                <span class="project-category">Fintech · Payments</span>
-                <h3>PAYU Subscription Model</h3>
-                <p>A user-friendly payment solution integrating Interledger Open Payments API.</p>
-                <p>
-                    <a href="https://github.com/LethaboCodes/Pay-as-You-Use-Subscription-System" target="_blank" rel="noopener noreferrer">
-                        View the GitHub Repository
-                    </a>
-                </p>
-                <div class="screenshot-gallery">
-                    <img src="Open Payments/Desktop - 1.png" alt="Login Screen" width="200" style="margin: 5px;">
-                    <img src="Open Payments/Desktop - 2.png" alt="Dashboard" width="200" style="margin: 5px;">
+            </article>
+            <article class="project">
+                <span class="project-category">Student project · Mobile app</span>
+                <h3>TuToR</h3>
+                <p>I helped build a mobile app where UCT students can find a tutor by course and availability, book sessions and chat. I also updated the app’s build dependencies.</p>
+                <p class="stack">React Native, Firebase</p>
+                <a href="https://github.com/LethaboCodes/TuToR-App" target="_blank" rel="noopener noreferrer" aria-label="View source for TuToR (new tab)">View source <span aria-hidden="true">↗</span></a>
+                <div class="screenshot-gallery" tabindex="0" role="region" aria-label="TuToR screenshots, scroll horizontally">
+                    <img src="TuToR%20App/Home%20Screen.png" alt="Student home screen" width="237" height="512" loading="lazy">
+                    <img src="TuToR%20App/Frame%206.png" alt="Session chat" width="248" height="512" loading="lazy">
+                    <img src="TuToR%20App/Profile%20Screen.png" alt="Tutor profile" width="237" height="512" loading="lazy">
+                    <img src="TuToR%20App/Find%20Tutor%20Screen%205.png" alt="Tutor results with price and rating filters" width="237" height="512" loading="lazy">
+                    <img src="TuToR%20App/Sign%20In%20Screen.png" alt="Sign in" width="237" height="512" loading="lazy">
+                    <img src="TuToR%20App/Notifications%20Screen.png" alt="Notifications" width="237" height="512" loading="lazy">
+                    <img src="TuToR%20App/Welcome%20Screen.png" alt="Welcome screen" width="237" height="512" loading="lazy">
+                    <img src="TuToR%20App/Tutor%20Home%20Screen.png" alt="Tutor home screen" width="237" height="512" loading="lazy">
                 </div>
+            </article>
+            <article class="project">
+                <span class="project-category">Hackathon · Team prototype</span>
+                <h3>PAYU</h3>
+                <p>Our team explored charging readers only on days they use a subscription, with a monthly cap. We simulated payments and displayed pending charges on a dashboard.</p>
+                <p class="stack">React, Node.js, Firebase, Interledger Open Payments</p>
+                <a href="https://github.com/LethaboCodes/Pay-as-You-Use-Subscription-System" target="_blank" rel="noopener noreferrer" aria-label="View source for PAYU (new tab)">View source <span aria-hidden="true">↗</span></a>
+                <div class="screenshot-gallery" tabindex="0" role="region" aria-label="PAYU screenshots, scroll horizontally">
+                    <img src="Open%20Payments/Desktop%20-%201.png" alt="Subscription account creation" width="720" height="512" loading="lazy">
+                    <img src="Open%20Payments/Desktop%20-%202.png" alt="Prototype dashboard with simulated usage and amounts" width="720" height="512" loading="lazy">
+                </div>
+            </article>
+            <article class="project">
+                <span class="project-category">Tourism · Storefront prototype</span>
+                <h3>HIKE</h3>
+                <p>I built a rental storefront for visitors exploring South Africa. It shows how travellers could browse outdoor equipment and select gear for a trip.</p>
+                <p class="stack">Wix</p>
+                <a href="https://ltslet011.wixsite.com/hike-1" target="_blank" rel="noopener noreferrer" aria-label="View prototype for HIKE (new tab)">View prototype <span aria-hidden="true">↗</span></a>
+                <div class="project-preview">
+                    <a class="project-preview-link" href="https://ltslet011.wixsite.com/hike-1" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"></a>
+                    <iframe src="https://ltslet011.wixsite.com/hike-1" title="HIKE preview" loading="lazy" tabindex="-1" inert scrolling="no" referrerpolicy="no-referrer"></iframe>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section id="education" aria-labelledby="education-title">
+        <h2 class="backdrop-text" id="education-title">Education</h2>
+        <div class="split">
+            <div class="education-items">
+                <p class="date">2022 – 2024</p>
+                <h3>Bachelor of Science (BSc)</h3>
+                <p>Computer Science and Business Computing</p>
+                <p>University of Cape Town</p>
+            </div>
+            <div class="certificates">
+                <h3>Certifications</h3>
+                <h4><a href="https://udemy-certificate.s3.amazonaws.com/image/UC-b09aa6a5-eacb-4d2c-bf10-2d016b08d652.jpg">Secure Coding in C# and .NET <span aria-hidden="true">↗</span></a></h4>
+                <p>Udemy · October 2026</p>
+                <small>Credential ID <code>UC-b09aa6a5-eacb-4d2c-bf10-2d016b08d652</code></small>
+                <h4><a href="https://udemy-certificate.s3.amazonaws.com/image/UC-32cc8b1e-4328-4df0-979b-76d5bf4fe6d9.jpg">Design Microservices Architecture with Patterns &amp; Principles <span aria-hidden="true">↗</span></a></h4>
+                <p>Udemy · May 2026</p>
+                <small>Credential ID <code>UC-32cc8b1e-4328-4df0-979b-76d5bf4fe6d9</code></small>
             </div>
         </div>
     </section>
 
-    <section id="contact">
-        <!-- Backdrop text -->
-        <div class="backdrop-text">CONTACT</div>
-        
-        <!-- Contact information -->
+    <section id="contact" class="split">
+        <h2 class="backdrop-text">Contact</h2>
         <div class="contact-items">
-            <p>Phone: 067 210 3507</p>
-            <p>WhatsApp: 067 210 3507</p>
-            <p><a href="mailto:simonletsoalo70@gmail.com">Email</a></p>
-            <p><a href="https://www.linkedin.com/in/lethabo07/" target="_blank">LinkedIn</a></p>
-            <p><a href="https://github.com/LethaboCodes" target="_blank">GitHub</a></p>
+            <a href="mailto:simonletsoalo70@gmail.com">simonletsoalo70@gmail.com <span aria-hidden="true">↗</span></a>
+            <a href="https://www.linkedin.com/in/lethabo07/">LinkedIn <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/LethaboCodes">GitHub <span aria-hidden="true">↗</span></a>
         </div>
-
     </section>
+    </main>
 
     <footer>
-        <p> © 2025 </p>
+        <span>© Lethabo Letsoalo</span>
+        <span id="last-updated-date"></span>
+        <a href="#start">Back to top ↑</a>
     </footer>
-
-    <script>
-        (function () {
-            const nav = document.querySelector('nav');
-            const spacer = document.getElementById('nav-spacer');
-            const profileImage = document.querySelector('.profile-image');
-            if (!nav || !spacer) return;
-
-            let navStart = 0;
-            let navHeight = 0;
-            let isFixed = false;
-            let ticking = false;
-
-            function setFixed(shouldStick) {
-                if (shouldStick === isFixed) return;
-                isFixed = shouldStick;
-                nav.classList.toggle('is-fixed', shouldStick);
-                spacer.style.height = shouldStick ? navHeight + 'px' : '0px';
-            }
-
-            function updateStickyState() {
-                if (ticking) return;
-                ticking = true;
-                window.requestAnimationFrame(function () {
-                    const shouldStick = window.scrollY >= (navStart - 1);
-                    setFixed(shouldStick);
-                    ticking = false;
-                });
-            }
-
-            function recalcStart() {
-                const wasFixed = isFixed;
-                if (wasFixed) setFixed(false);
-
-                navHeight = Math.ceil(nav.getBoundingClientRect().height);
-                navStart = nav.getBoundingClientRect().top + window.scrollY;
-                setFixed(window.scrollY >= (navStart - 1));
-            }
-
-            window.addEventListener('scroll', updateStickyState, { passive: true });
-            window.addEventListener('resize', recalcStart);
-            window.addEventListener('load', recalcStart);
-
-            if (profileImage) {
-                profileImage.addEventListener('contextmenu', function (event) {
-                    event.preventDefault();
-                });
-
-                profileImage.addEventListener('dragstart', function (event) {
-                    event.preventDefault();
-                });
-            }
-
-            recalcStart();
-        })();
-
-        // Keep the project carousel accessible by button, touch, trackpad and keyboard.
-        const projectList = document.getElementById('project-list');
-        document.querySelectorAll('.projects-arrow').forEach(function (button) {
-            button.addEventListener('click', function () {
-                const card = projectList.querySelector('.project');
-                const distance = card ? card.getBoundingClientRect().width + 24 : projectList.clientWidth;
-                projectList.scrollBy({ left: Number(button.dataset.direction) * distance, behavior: 'smooth' });
-            });
-        });
-
-        // Fetch and display latest commit date
-        async function updateLatestCommitDate() {
-            const apiUrl = 'https://api.github.com/repos/LethaboCodes/LethaboCodes.github.io/commits?per_page=1';
-            
-            try {
-                const response = await fetch(apiUrl);
-                if (!response.ok) {
-                    throw new Error(`HTTP error! Status: ${response.status}`);
-                }
-                
-                const data = await response.json();
-                const dateString = data[0].commit.committer.date;
-                
-                // Convert string to Date
-                const commitDate = new Date(dateString);
-                
-                const formatOptions = { 
-                    year: 'numeric', 
-                    month: 'long', 
-                    day: 'numeric',
-                    hour: '2-digit', 
-                    minute: '2-digit',
-                    timeZoneName: 'short'
-                };
-                const formattedDate = commitDate.toLocaleString(undefined, formatOptions);
-                
-                const displayElement = document.getElementById('last-updated-date');
-                if (displayElement) {
-                    displayElement.textContent = formattedDate;
-                }
-            } catch (error) {
-                console.error('Failed to fetch commit date:', error);
-            }
-        }
-        
-        document.addEventListener('DOMContentLoaded', updateLatestCommitDate);
-    </script>
 </body>
 </html>

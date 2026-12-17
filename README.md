@@ -1,78 +1,20 @@
-# Lethabo Letsoalo | Portfolio
+# Lethabo Letsoalo | Software engineering portfolio
 
-![Portfolio Banner](favicon.png)
+[View the portfolio](https://lethabocodes.github.io/)
 
-Welcome to my personal portfolio. I am **Lethabo Letsoalo**, a Full-Stack Software Engineer passionate about creating meaningful and efficient digital solutions.
+I’m a full-stack software engineer in Cape Town. My work at DigiOutsource focuses on .NET backend services, event-driven integrations and supporting distributed applications in production.
 
----
+The site covers my progression from graduate to Software Engineer I, the Graduate Innovation Challenge, practical engineering skills and my approach to coding agents. Selected projects include Nabbit, Hair by Emy, TuToR, PAYU and HIKE.
 
-## About Me
+## Local preview
 
-The name "Lethabo" means "joy" in Sepedi, reflecting my belief in the power of happiness and positivity. I aim to embody this joy in every aspect of life, from work to personal growth, creating solutions that inspire and uplift others.
+Run `python -m http.server 8000 --bind 127.0.0.1` from this directory and open [the local site](http://127.0.0.1:8000/). GitHub Pages serves the files directly. No package installation or build step is required.
 
-I am skilled in **Full-Stack Engineering**, specializing in backend systems, frontend interfaces, and robust, scalable applications. My goal is to deliver impactful, clean, and maintainable software while continually learning and improving.
+- `index.html` holds the content, metadata and native disclosure elements.
+- `styles.css` defines the layout, responsive behaviour and motion preferences.
+- `portfolio.js` enhances navigation, carousel controls and the optional GitHub update date.
+- `profile.png` is the original portrait and social preview. The two WebP sizes are used on the page.
 
----
+When editing, check keyboard navigation, the mobile menu, skill disclosures, horizontal previews and reduced motion. Verify external links and project status before publishing.
 
-## Education
-
-- **B.Sc. Computer Science & Business Computing**, University of Cape Town (2022 - 2024)
-
----
-
-## Skills
-
-| Skill                              | Experience | Proficiency  |
-| ---------------------------------- | ---------- | ------------ |
-| Java                               | Moderate   | Intermediate |
-| SQL & Relational Databases (MySQL) | Moderate   | Intermediate |
-| Version Control (Git/GitHub)       | Moderate   | Intermediate |
-| Unit Testing (JUnit)               | Moderate   | Intermediate |
-| Python                             | Moderate   | Intermediate |
-| C# (.NET)                          | Limited    | Beginner     |
-| HTML & CSS                         | Extensive  | Advanced     |
-| JavaScript                         | Limited    | Beginner     |
-| React                              | Limited    | Beginner     |
-| Requirements Gathering             | Moderate   | Intermediate |
-| System Design                      | Moderate   | Intermediate |
-| Software Architecture              | Moderate   | Intermediate |
-| Object-Oriented Design             | Extensive  | Intermediate |
-| API Design (RESTful)               | Limited    | Beginner     |
-
----
-
-## Projects
-
-### Afurom Website
-
-- Designed and developed a responsive website showcasing innovative content.
-- [Visit the Website](https://afurom.com/)
-
-### HIKE: Tourism eCommerce Solution
-
-- Developed an eCommerce prototype for South African tourism.
-- [Visit the HIKE Website](https://ltslet011.wixsite.com/hike-1)
-
-### TuToR Platform
-
-- Mobile tutoring app for UCT students with authentication, tutor matching, real-time chat, and session management.
-- [View GitHub Repository](https://github.com/LethaboCodes/TuToR-App)
-
-### PAYU Subscription Model
-
-- User-friendly payment solution integrating Interledger Open Payments API.
-- [View GitHub Repository](https://github.com/LethaboCodes/Pay-as-You-Use-Subscription-System)
-
----
-
-## Contact
-
-- **Phone:** [067 210 3507](tel:0672103507)
-- **WhatsApp:** [Message Me](https://wa.me/27672103507)
-- **Email:** [simonletsoalo70@gmail.com](mailto:simonletsoalo70@gmail.com)
-- **LinkedIn:** [Lethabo Letsoalo](https://www.linkedin.com/in/lethabo07/)
-- **GitHub:** [LethaboCodes](https://github.com/LethaboCodes)
-
----
-
-_Last Updated: October 13, 2025_
+[GitHub](https://github.com/LethaboCodes) · [LinkedIn](https://www.linkedin.com/in/lethabo07/) · [Email](mailto:simonletsoalo70@gmail.com)
