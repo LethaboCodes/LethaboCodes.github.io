@@ -41,7 +41,12 @@ function size() {
     const density = hero ? Math.max(devicePixelRatio, 1.5) : devicePixelRatio;
     const ratio = Math.min(density, hero ? 2.5 : limited ? 1.3 : 1.75, Math.sqrt(pixels / (w*h)));
     const minimum = hero ? Math.min(devicePixelRatio, 1.5) : .85;
-    gpu.configure(name, w, h, Math.min(ratio, Math.max(minimum, ratio * current.quality)), compact.matches);
+    // The portrait stays centred on wide screens. Only the silk continues into the gutter.
+    const gutter = hero && !compact.matches
+        ? element.parentElement.getBoundingClientRect().right - document.querySelector('.profile-image').getBoundingClientRect().right
+        : 0;
+    gpu.configure(name, w, h, Math.min(ratio, Math.max(minimum, ratio * current.quality)),
+        compact.matches, 1 - gutter / w);
     gpu.draw(current.time, x, y);
 }
 
@@ -106,7 +111,7 @@ async function sync() {
         if (loading) return;
         loading = true;
         try {
-            const { studio } = await import('./renderer.js?v=7');
+            const { studio } = await import('./renderer.js?v=8');
             gpu = studio(limited);
             gpu.canvas.addEventListener('webglcontextlost', fallback, { once: true });
         } catch {

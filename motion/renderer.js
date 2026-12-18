@@ -1,5 +1,5 @@
 import { WebGLRenderer, Scene, OrthographicCamera, Vector2 } from './three.module.js';
-import { createArtwork } from './scenes.js?v=7';
+import { createArtwork } from './scenes.js?v=8';
 
 export function studio(low) {
     const renderer = new WebGLRenderer({
@@ -10,13 +10,13 @@ export function studio(low) {
     const scene = new Scene();
     const uniforms = {
         t: { value: 0 }, tilt: { value: new Vector2() },
-        pixel: { value: 1 }, compact: { value: 0 }
+        pixel: { value: 1 }, compact: { value: 0 }, frameScale: { value: 1 }
     };
     // Allocate on first view and reuse compiled materials on return trips.
     const artworks = new Map();
     let art;
 
-    function configure(name, width, height, ratio, compact) {
+    function configure(name, width, height, ratio, compact, frameScale = 1) {
         if (art?.name !== name) {
             if (art) scene.remove(art);
             art = artworks.get(name);
@@ -31,6 +31,7 @@ export function studio(low) {
         renderer.setSize(Math.round(width * ratio), Math.round(height * ratio), false);
         uniforms.pixel.value = ratio * Math.min(1.2, width / (low ? 360 : 490));
         uniforms.compact.value = compact ? 1 : 0;
+        uniforms.frameScale.value = frameScale;
     }
 
     function draw(time, x, y) {

@@ -13,11 +13,15 @@ header, .workflow-intro, #contact { isolation: isolate; position: relative; }
 .art canvas { display: block; width: 100%; height: 100%; }
 .art.live { background-image: none; }
 .sculpture {
-    right: max(0px, (100% - 98rem) / 2);
+    right: 0;
     bottom: 0;
     height: 100%;
-    width: min(68%, 68rem);
-    background-image: url(hero.webp?v=7);
+    /* Extend into the portrait's right gutter while retaining the same left edge. */
+    width: calc(min(68%, 68rem) + max(0px, (100% - 98rem) / 2));
+    background-image: url(hero.webp?v=8);
+    /* The wide still contains 2.25 frames, cropped from the left like the canvas. */
+    background-position: left center;
+    background-size: max(100%, min(225%, 153rem)) 100%;
 }
 .field {
     inset: clamp(9rem, 12.7vw, 12rem) -9% -6% -12%;
@@ -66,18 +70,15 @@ header, .workflow-intro, #contact { isolation: isolate; position: relative; }
 }
 @media (max-width: 680px) {
     .sculpture {
-        right: 0;
         width: 100%;
+        background-size: 100% 100%;
         height: min(90vw, 47svh, 26rem);
         mask-image: linear-gradient(transparent, #000 12%);
-        background-image: url(hero-mobile.webp?v=7);
+        background-image: url(hero-mobile.webp?v=8);
     }
     .workflow-intro { padding-bottom: clamp(8rem, 46vw, 13rem); }
     .field { inset: auto -5% -1rem; height: clamp(9rem, 50vw, 14rem); }
     .folds { background-image: url(folds-mobile.webp); }
-}
-@media (min-width: 98rem) {
-    .sculpture { mask-image: linear-gradient(90deg, #000 95%, transparent); }
 }
 @media (forced-colors: active) {
     .art { display: none; }

@@ -17,6 +17,7 @@ mat2 spin(float a) {
 // Three sweeping silk panels. The cross-section twists along the spine,
 // opening the surface to the light as it rises behind the portrait.
 const silkVertex = common + `
+uniform float frameScale;
 attribute float layer;
 varying vec3 n, pos;
 varying vec2 cloth;
@@ -28,12 +29,16 @@ vec3 surface(float u, float v, float k) {
     float curl = .20*sin(phase + 4.2*u + k);
     float arch = sin(2.28*a - .26 + curl + .49*k);
     float ridge = .095*sin(3.2*a - .24*t + k*1.2 + tilt.y*.6);
-    float y = -.49 + .87*u + .32*arch + ridge + .185*k;
+    // Level the spine as it passes the shoulder so the next folds remain in frame.
+    float rise = mix(.87*u, .74, smoothstep(.78,1.1,u));
+    float y = -.49 + rise + .32*arch + ridge + .185*k;
     // Extend the falling end through the bottom edge at full width.
     float lead = 1. - smoothstep(.02,.25,u);
     y = mix(y, -.75 + 4.45*u + .16*k + .58*ridge, lead);
     float z = .23*cos(2.*a + .24*t) + .19*k;
-    float width = (.44 + .12*cos(2.*a + .26*t + k)) * pow(mix(max(.0001,sin(a)),.65,lead),.65);
+    float section = mix(max(.0001,sin(a)),.65,lead);
+    section = mix(section,.83,smoothstep(.7,.98,u));
+    float width = (.44 + .12*cos(2.*a + .26*t + k)) * pow(section,.65);
     float angle = 1.19*sin(1.81*a + .44 + .52*k + curl) + .39*k + .52*v + .19*tilt.y;
     float b = width * v;
     float x = -.99 + 2.19*u + .055*k + .06*sin(phase + k);
@@ -46,7 +51,10 @@ vec3 surface(float u, float v, float k) {
     return p;
 }
 void main() {
-    float u = mix(-.26,1.,position.x), v = position.y;
+    // Each unit of u spans 2.19 * .75 clip units. Extend the mesh past the
+    // new right edge without moving the portion already behind the portrait.
+    float extra = 2. * (1./frameScale - 1.) / (2.19 * .75);
+    float u = mix(-.26,1.22 + extra,position.x), v = position.y;
     vec3 p = surface(u, v, layer);
     vec3 du = surface(u+.0005, v, layer) - p;
     vec3 dv = surface(u, v+.001, layer) - p;
@@ -56,6 +64,7 @@ void main() {
     sheet = layer;
     // The desktop canvas is a third wider on the left. Keep the portrait end anchored.
     p.x = mix(.75*p.x + .25, p.x, compact);
+    p.x = (p.x + 1.) * frameScale - 1.;
     gl_Position = vec4(p.xy,-p.z*.5,1.);
 }
 `;
@@ -89,8 +98,7 @@ void main() {
     float fill = (1.-compact) * (1.-smoothstep(-1.05,-.80,pos.x))
                * smoothstep(-1.02,-.86,pos.y);
     light = mix(light, .64 + .36*clamp(light,0.,1.), fill);
-    float alpha = (.77 + .15*fresnel + .04*sheet - .23*edge)
-                * (1.-smoothstep(.85,1.,cloth.x));
+    float alpha = .77 + .15*fresnel + .04*sheet - .23*edge;
     gl_FragColor = vec4(vec3(clamp(light,.08,1.)), alpha);
 }
 `;
