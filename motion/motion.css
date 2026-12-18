@@ -1,0 +1,84 @@
+/* The DOM owns the composition. Swapping the renderer never affects layout. */
+header, .workflow-intro, #contact { isolation: isolate; position: relative; }
+.art {
+    position: absolute;
+    display: block;
+    z-index: -1;
+    pointer-events: none;
+    user-select: none;
+    overflow: hidden;
+    background-position: center;
+    background-size: 100% 100%;
+}
+.art canvas { display: block; width: 100%; height: 100%; }
+.art.live { background-image: none; }
+.sculpture {
+    right: max(0px, (100% - 98rem) / 2);
+    bottom: 0;
+    height: 100%;
+    width: min(68%, 68rem);
+    background-image: url(hero.webp?v=7);
+}
+.field {
+    inset: clamp(9rem, 12.7vw, 12rem) -9% -6% -12%;
+    background-image: url(field.webp);
+    mask-image: linear-gradient(transparent, #000 20%, #000 82%, transparent);
+}
+/* Keep the text grid aligned, including when the page gutters grow on wide screens. */
+#contact {
+    margin-inline: 0;
+    padding-inline: var(--gutter);
+    border-bottom: 0;
+}
+#contact::after {
+    content: "";
+    position: absolute;
+    inset: auto var(--gutter) 0;
+    border-bottom: 1px solid var(--rule);
+}
+.folds {
+    inset: 0;
+    mask-image: linear-gradient(transparent, #000 11%, #000 91%, transparent);
+    background-image: url(folds.webp);
+}
+#contact h2 { color: #dedede; }
+.contact-items a { text-shadow: 0 1px 5px #000; }
+.motion-toggle:not([hidden]) {
+    width: 2.75rem;
+    height: 2.75rem;
+    padding: 0;
+    border: 0;
+    color: #c9c9c9;
+    background: transparent;
+    display: grid;
+    place-items: center;
+    order: 1;
+    border-radius: 50%;
+    transition: color .2s, background .2s;
+}
+.motion-toggle:hover { color: #000; background: #fff; }
+.motion-toggle:not(.stopped) .play, .motion-toggle.stopped .pause { display: none; }
+@media (min-width: 761px) and (max-width: 880px) {
+    nav, #sections { gap: .6rem; }
+}
+@media (max-width: 760px) {
+    .motion-toggle:not([hidden]) { margin-left: auto; order: 0; }
+}
+@media (max-width: 680px) {
+    .sculpture {
+        right: 0;
+        width: 100%;
+        height: min(90vw, 47svh, 26rem);
+        mask-image: linear-gradient(transparent, #000 12%);
+        background-image: url(hero-mobile.webp?v=7);
+    }
+    .workflow-intro { padding-bottom: clamp(8rem, 46vw, 13rem); }
+    .field { inset: auto -5% -1rem; height: clamp(9rem, 50vw, 14rem); }
+    .folds { background-image: url(folds-mobile.webp); }
+}
+@media (min-width: 98rem) {
+    .sculpture { mask-image: linear-gradient(90deg, #000 95%, transparent); }
+}
+@media (forced-colors: active) {
+    .art { display: none; }
+}

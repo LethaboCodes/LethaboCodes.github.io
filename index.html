@@ -18,8 +18,10 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;family=Space+Grotesk:wght@400..700&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=3">
-    <script src="portfolio.js?v=3" defer></script>
+    <link rel="stylesheet" href="styles.css?v=4">
+    <link rel="stylesheet" href="motion/motion.css?v=7">
+    <script type="module" src="motion/motion.js?v=7"></script>
+    <script src="portfolio.js?v=4" defer></script>
 </head>
 <body id="start">
     <a class="skip" href="#about">Skip to content</a>
@@ -29,6 +31,7 @@
         <a href="https://www.linkedin.com/in/lethabo07/">LinkedIn ↗</a>
     </div>
     <header>
+        <span class="art sculpture" aria-hidden="true"></span>
         <div>
             <p class="portfolio-label"><span aria-hidden="true">&lt;/&gt;</span> Portfolio</p>
             <h1>Lethabo<br> Letsoalo</h1>
@@ -42,6 +45,12 @@
 
     <nav aria-label="Main">
         <a href="#start">LETHABO</a>
+        <button class="motion-toggle" type="button" hidden aria-label="Pause motion" title="Pause motion">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                <path class="pause" d="M4 2h2.5v12H4zm5.5 0H12v12H9.5z"/>
+                <path class="play" d="M3 1.5 14 8 3 14.5Z"/>
+            </svg>
+        </button>
         <button type="button" aria-expanded="false" aria-controls="sections" hidden>Menu</button>
         <div id="sections">
             <a href="#about">About me</a>
@@ -149,7 +158,8 @@
         </div>
 
         <article class="workflow split" id="ai">
-            <div>
+            <div class="workflow-intro">
+                <span class="art field" aria-hidden="true"></span>
                 <h3>AI-assisted <br>engineering</h3>
                 <p>Cursor, GitHub Copilot and OpenAI Codex</p>
             </div>
@@ -256,6 +266,7 @@
     </section>
 
     <section id="contact" class="split">
+        <span class="art folds" aria-hidden="true"></span>
         <h2 class="backdrop-text">Contact</h2>
         <div class="contact-items">
             <a href="mailto:simonletsoalo70@gmail.com">simonletsoalo70@gmail.com <span aria-hidden="true">↗</span></a>

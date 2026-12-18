@@ -106,7 +106,7 @@ nav a::after {
     transition: transform .2s ease;
 }
 nav a:is(:hover, [aria-current])::after { transform: scaleX(1); }
-nav button { display: none; }
+nav button[aria-controls] { display: none; }
 
 /* Oversized section titles and two-column stories */
 main > section {
@@ -393,7 +393,7 @@ footer { justify-content: space-between; color: var(--muted); flex-wrap: wrap; p
 @media (max-width: 760px) {
     :root { --nav-height: 3.5rem; }
     nav { flex-wrap: wrap; gap: 0; scroll-margin-top: calc(-1 * var(--nav-height)); }
-    nav button:not([hidden]) {
+    nav button[aria-controls]:not([hidden]) {
         display: flex;
         align-items: center;
         gap: .7rem;
@@ -402,7 +402,7 @@ footer { justify-content: space-between; color: var(--muted); flex-wrap: wrap; p
         background: none;
         border: 0;
     }
-    nav button::after {
+    nav button[aria-controls]::after {
         content: "";
         width: .6rem;
         height: .6rem;
@@ -410,9 +410,9 @@ footer { justify-content: space-between; color: var(--muted); flex-wrap: wrap; p
         border-right: 2px solid;
         transform: translateY(-2px) rotate(45deg);
     }
-    nav button[aria-expanded="true"]::after { transform: translateY(2px) rotate(225deg); }
+    nav button[aria-controls][aria-expanded="true"]::after { transform: translateY(2px) rotate(225deg); }
     #sections { flex-basis: 100%; flex-wrap: wrap; gap: .25rem 1rem; }
-    nav button:not([hidden]) + #sections {
+    nav button[aria-controls]:not([hidden]) + #sections {
         position: absolute;
         top: 100%;
         left: 0;
@@ -424,7 +424,7 @@ footer { justify-content: space-between; color: var(--muted); flex-wrap: wrap; p
         max-height: calc(100dvh - var(--nav-height));
         overflow: auto;
     }
-    nav button[aria-expanded="false"]:not([hidden]) + #sections { display: none; }
+    nav button[aria-controls][aria-expanded="false"]:not([hidden]) + #sections { display: none; }
     #sections a { justify-self: start; }
 }
 @media (max-width: 680px) {

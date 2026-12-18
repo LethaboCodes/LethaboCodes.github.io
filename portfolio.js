@@ -1,5 +1,5 @@
 const nav = document.querySelector('nav');
-const menu = nav.querySelector('button');
+const menu = nav.querySelector('button[aria-controls]');
 const links = [...nav.querySelectorAll('a')];
 const targets = links.map(link => document.querySelector(link.hash));
 const mobile = matchMedia('(max-width: 760px)');
